@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+<h2>Help Desk Dashboard</h2>
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Total Records</h3>
+<p id="total"></p>
+</div>
+
+<div class="card">
+<h3>Average</h3>
+<p id="average"></p>
+</div>
+
+<div class="card">
+<h3>Maximum</h3>
+<p id="max"></p>
+</div>
+
+<div class="card">
+<h3>Minimum</h3>
+<p id="min"></p>
+</div>
+
+</div>
+
+<div class="buttons">
+<button onclick="location.href='adddata.html'">Add Daily Data</button>
+<button onclick="location.href='viewdata.html'">View Monthly Data</button>
+<button onclick="location.href='probability.html'">Probability Distribution</button>
+</div>
+
+<script src="script.js"></script>
+<script>loadDashboard()</script>
+
+</body>
+</html>
